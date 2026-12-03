@@ -8,7 +8,7 @@ I contribute fixes and features to open-source projects in TypeScript full-stack
 <!-- oss:start -->
 | Project | Contribution | Status | Date |
 |---|---|---|---|
-| [moq-dev/moq](https://github.com/moq-dev/moq) ★1.6k | [fix(quic): send MTU probes only on a validated path](https://github.com/moq-dev/moq/pull/7788) | ✅ Merged | 2026-11-04 |
+| [moq-dev/moq](https://github.com/moq-dev/moq) ★1.7k | [fix(quic): send MTU probes only on a validated path](https://github.com/moq-dev/moq/pull/7788) | ✅ Merged | 2026-11-04 |
 | [nitrojs/nitro](https://github.com/nitrojs/nitro) ★11.5k | [fix(vite): set the root `build.outDir` to the client output dir](https://github.com/nitrojs/nitro/pull/5026) | ✅ Merged | 2026-11-10 |
 | [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) ★19.3k | [[fix] Support evaluators that return a dictionary of metrics in SentenceTransformer.old_fit()](https://github.com/huggingface/sentence-transformers/pull/4320) | ✅ Merged | 2026-11-05 |
 | [huggingface/transformers.js](https://github.com/huggingface/transformers.js) ★16.5k | [Allow configuring `padding` and `truncation` in `Text2TextGenerationPipeline`](https://github.com/huggingface/transformers.js/pull/1844) | 🔄 In review | 2026-11-03 |
